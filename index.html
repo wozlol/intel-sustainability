@@ -4,21 +4,33 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Intel Sustainability Through the Ages</title>
-  <script src="https://cdn.tailwindcss.com"></script>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <img src="img/intel-header-logo.svg" alt="" class="preloader-logo" />
+      <div class="preloader-spinner" aria-hidden="true"></div>
+      <p class="preloader-text">Loading the timeline</p>
+    </div>
+  </div>
+
   <div class="page-shell" id="top">
     <nav class="site-navbar">
       <a class="logo-link" href="#top">
         <img src="img/intel-header-logo.svg" alt="Intel logo" />
       </a>
-      <div class="nav-links">
+      <div class="nav-links" id="navLinks">
         <a class="nav-link" href="#timeline">Timeline</a>
         <a class="nav-link" href="#strategy">Strategy</a>
         <a class="nav-link" href="#manufacturing">Manufacturing</a>
         <a class="nav-link" href="#climate">Climate</a>
       </div>
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
     </nav>
 
     <header class="hero">
@@ -40,9 +52,10 @@
           Our commitment to innovation has shaped a more sustainable future
           for technology and our planet.
         </p>
-        <div class="hero-actions">
-          <a class="hero-button" href="#timeline">Explore the Timeline</a>
-        </div>
+      </div>
+
+      <div class="hero-actions">
+        <a class="hero-button" href="#timeline">Explore the Timeline</a>
       </div>
     </header>
 
@@ -50,7 +63,6 @@
       <section class="timeline-section" id="timeline">
         <div class="timeline-heading">
           <div>
-            <div class="section-kicker">Sustainability Journey</div>
             <h2>Milestones</h2>
           </div>
           <div class="timeline-controls" aria-label="timeline navigation">
@@ -61,9 +73,10 @@
 
         <div class="timeline-window">
           <div class="timeline-track" id="timelineTrack">
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(155, 234, 252, 0.88);">
               <div class="card-image">
-                <img src="img/1.jpg" alt="Intel founding image" />
+                <img src="img/1.jpg" alt="Illustration of Robert Noyce and Gordon Moore renaming the company to Intel Corporation in 1968" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">The company begins as a semiconductor and memory technology pioneer, building the technologies that power future computing.</span>
                 </div>
@@ -78,10 +91,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(190, 233, 200, 0.86);">
               <div class="card-image">
-                <img src="img/2.jpg" alt="Microprocessor image" />
+                <img src="img/2.jpg" alt="Intel 4004 microprocessor artwork marking the start of the microprocessor era" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">The 4004 introduces the microprocessor era and begins Intel's long role in expanding computing access.</span>
                 </div>
@@ -96,10 +123,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(176, 207, 251, 0.88);">
               <div class="card-image">
-                <img src="img/3.jpg" alt="Processor architecture image" />
+                <img src="img/3.jpg" alt="Illustration marking the launch of the 8086 processor and the x86 architecture" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">The x86 architecture becomes a foundation for flexible and widely deployed computing platforms.</span>
                 </div>
@@ -114,10 +155,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(170, 232, 221, 0.86);">
               <div class="card-image">
-                <img src="img/4.jpg" alt="386 processor image" />
+                <img src="img/4.jpg" alt="Illustration of the Intel 386 processor and its 32-bit architecture" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">The 386 expands the capabilities of personal computers and sets a new benchmark for mainstream computing.</span>
                 </div>
@@ -132,10 +187,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(199, 224, 184, 0.88);">
               <div class="card-image">
-                <div class="card-image-slot"><span>Environmental Data</span></div>
+                <img src="img/5.jpg" alt="Chart showing Intel's greenhouse gas emissions peaking in 2006 before declining" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">Intel reports the highest point in operational greenhouse gas emissions before long-term environmental reduction programs accelerate.</span>
                 </div>
@@ -150,10 +219,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(182, 234, 205, 0.84);">
               <div class="card-image">
-                <div class="card-image-slot"><span>Strategy</span></div>
+                <img src="img/6.jpg" alt="Rendering of an Intel campus with solar panels and wind turbines representing the RISE strategy and 2030 goals" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">RISE connects Intel's responsible product strategy to public goals across sustainability, inclusion, and enabling technology.</span>
                 </div>
@@ -168,10 +251,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(171, 225, 246, 0.87);">
               <div class="card-image">
-                <div class="card-image-slot"><span>Net-Zero</span></div>
+                <img src="img/7.jpg" alt="Intel manufacturing campus with a net-zero emblem representing the 2040 net-zero commitment" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">The 2040 net-zero target formalizes long-term operational climate reduction commitments.</span>
                 </div>
@@ -186,10 +283,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(193, 231, 217, 0.84);">
               <div class="card-image">
-                <div class="card-image-slot"><span>Renewables</span></div>
+                <img src="img/8.jpg" alt="Wind turbines, solar farm, and hydroelectric dam representing renewable electricity sources" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">Intel reports high renewable electricity coverage as part of a broader strategy to lower manufacturing emissions.</span>
                 </div>
@@ -204,10 +315,24 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
 
+            <div class="milestone-card-wrap">
             <article class="milestone-card" tabindex="0" style="--card-light: rgba(214, 237, 202, 0.88);">
               <div class="card-image">
-                <div class="card-image-slot"><span>Summit</span></div>
+                <img src="img/9.jpg" alt="Attendees at Intel's Sustainability Summit celebrating collaboration on sustainable semiconductor manufacturing" />
                 <div class="card-image-learn-more">
                   <span class="card-image-learn-more-text">The summit advances cross-sector cooperation around supply chains, climate, water, and responsible manufacturing.</span>
                 </div>
@@ -222,6 +347,19 @@
               </div>
               <span class="card-glass" aria-hidden="true"></span>
             </article>
+              <div class="leaf-burst" aria-hidden="true">
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              <span class="leaf"><span class="leaf-inner"></span></span>
+              </div>
+            </div>
           </div>
         </div>
 
